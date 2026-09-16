@@ -11,7 +11,7 @@ export interface AuthRequest {
   redirectUri: string;
   scope: string;
   state: string;
-  nonce: string;
+  nonce: string | null;
   codeChallenge: string;
 }
 
@@ -30,7 +30,8 @@ export type AuthValidation =
 
 /**
  * Validiert eine /authorize-Anfrage gemäß OAuth/OIDC + den Sicherheitsvorgaben:
- * PKCE S256, state und nonce werden durchgesetzt; redirect_uri exakter Allowlist-Match.
+ * PKCE S256 und state werden durchgesetzt; nonce ist optional.
+ * redirect_uri wird exakt gegen die Allowlist geprüft.
  */
 export async function validateAuthorizeRequest(
   sp: URLSearchParams,
@@ -80,7 +81,6 @@ export async function validateAuthorizeRequest(
     return fail('invalid_request', 'code_challenge_method muss S256 sein.');
   }
   if (!state) return fail('invalid_request', 'state ist erforderlich.');
-  if (!nonce) return fail('invalid_request', 'nonce ist erforderlich.');
 
   // Pro-Client-Scope-Begrenzung: leer = keine Einschränkung. `openid` immer erlaubt.
   const effectiveScope =
