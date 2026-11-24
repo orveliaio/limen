@@ -15,7 +15,9 @@ export async function GET(
   _req: Request,
   { params }: { params: Promise<{ userId: string }> },
 ) {
-  const { userId } = await params;
+  const { userId: avatarId } = await params;
+  const isJpeg = avatarId.endsWith('.jpg');
+  const userId = isJpeg ? avatarId.slice(0, -4) : avatarId;
   // Nicht-UUID würde in Postgres (uuid-Spalte) einen 500 werfen → sauber als 404 abfangen.
   if (!UUID_RE.test(userId)) return new NextResponse(null, { status: 404 });
 
@@ -29,12 +31,13 @@ export async function GET(
     return new NextResponse(null, { status: 404 });
   }
 
-  const data = await readAvatar(user.avatarPath);
+  const format = isJpeg ? 'jpeg' : 'webp';
+  const data = await readAvatar(user.avatarPath, format);
   if (!data) return new NextResponse(null, { status: 404 });
 
   return new NextResponse(new Uint8Array(data), {
     headers: {
-      'Content-Type': 'image/webp',
+      'Content-Type': `image/${format}`,
       'Cache-Control': 'public, max-age=300',
     },
   });

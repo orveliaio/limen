@@ -72,10 +72,16 @@ export async function deleteAvatar(filename: string): Promise<void> {
   await fs.rm(path.join(dir, path.basename(filename)), { force: true });
 }
 
-export async function readAvatar(filename: string): Promise<Buffer | null> {
+export async function readAvatar(filename: string, format: 'webp' | 'jpeg'): Promise<Buffer | null> {
   const dir = uploadDir();
   try {
-    return await fs.readFile(path.join(dir, path.basename(filename)));
+    const data = await fs.readFile(path.join(dir, path.basename(filename)));
+    if (format === 'webp') return data;
+
+    return await sharp(data)
+      .flatten({ background: '#ffffff' })
+      .jpeg({ quality: 90 })
+      .toBuffer();
   } catch {
     return null;
   }

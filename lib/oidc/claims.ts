@@ -17,7 +17,7 @@ export function buildClaims(user: User, scope: string): Record<string, unknown> 
     claims.name = user.name;
     if (user.avatarPath) {
       const v = user.updatedAt ? user.updatedAt.getTime() : '';
-      claims.picture = `${issuer()}/avatar/${user.id}${v ? `?v=${v}` : ''}`;
+      claims.picture = `${issuer()}/avatar/${user.id}.jpg${v ? `?v=${v}` : ''}`;
     }
   }
 

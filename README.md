@@ -107,6 +107,9 @@ Client unter `/admin/clients` registrieren (Redirect-URI exakt eintragen; `clien
 `name`, optional `picture`/`email`. Beispiel für Auth.js („generic OIDC provider") und Details
 siehe [`CLAUDE.md`](./CLAUDE.md).
 
+Der Claim `picture` verweist auf das JPEG-Profilbild unter `/avatar/<userId>.jpg`.
+Unter `/avatar/<userId>` ist dasselbe Profilbild als WebP verfügbar.
+
 ## Lokale Entwicklung
 
 ```bash
