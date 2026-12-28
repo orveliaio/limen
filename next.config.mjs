@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright (C) 2026 Leviora Studio
+// Copyright (C) 2026 Orvelia
 /** @type {import('next').NextConfig} */
 
 // CSRF-Schutz der Server Actions: Next.js gleicht den Origin-Header gegen den (ggf. vom

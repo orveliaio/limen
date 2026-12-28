@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright (C) 2026 Leviora Studio
+// Copyright (C) 2026 Orvelia
 /**
  * Avatar mit Initialen-Fallback:
  * - Initialen: max. 2 Zeichen aus an [\s._-] getrennten Teilen, sonst erste 2 Zeichen

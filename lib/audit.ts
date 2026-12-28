@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright (C) 2026 Leviora Studio
+// Copyright (C) 2026 Orvelia
 import { headers } from 'next/headers';
 import { auditLog, db } from '@/db';
 import { getClientIp } from './auth';

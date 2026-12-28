@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright (C) 2026 Leviora Studio
+// Copyright (C) 2026 Orvelia
 /**
  * Next.js Instrumentation: läuft einmalig beim Serverstart (Node-Runtime).
  * Führt Migrationen, Admin-Seed und Signaturschlüssel-Bootstrap aus.

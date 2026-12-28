@@ -16,7 +16,7 @@ Der Dienst ist **die zentrale Stelle für Identität** (Konten, Login, Profil). 
 | Passwort-Reset | **Nur Admin-Reset** (kein Mailversand; später nachrüstbar) |
 | Consent-Screen | Wird für **first-party**-Clients übersprungen |
 | Self-Service | Passwort ändern, Name ändern, Avatar verwalten. Username ist **immutabel**. |
-| Lizenz | **AGPL-3.0-only** — ausdrücklich nur Version 3, **kein** „or later". © Leviora Studio. |
+| Lizenz | **AGPL-3.0-only** — ausdrücklich nur Version 3, **kein** „or later". © Orvelia. |
 
 ## Lizenz-Konvention (bei neuen Dateien beachten)
 
@@ -24,7 +24,7 @@ Jede Quelldatei trägt in den ersten beiden Zeilen:
 
 ```ts
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright (C) 2026 Leviora Studio
+// Copyright (C) 2026 Orvelia
 ```
 
 In CSS als Block-Kommentar (`/* … */`). **Nicht** `AGPL-3.0-or-later` (die frühere Angabe, bewusst

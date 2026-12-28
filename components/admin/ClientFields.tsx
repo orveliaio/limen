@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright (C) 2026 Leviora Studio
+// Copyright (C) 2026 Orvelia
 /** Gemeinsame Formularfelder für Registrierung/Bearbeitung einer Client-App. */
 export function ClientFields({
   idPrefix,

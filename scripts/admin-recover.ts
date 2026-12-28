@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright (C) 2026 Leviora Studio
+// Copyright (C) 2026 Orvelia
 /**
  * Break-Glass-Admin-Recovery (NUR mit Server-/DB-Zugriff ausführbar).
  * Notfall-Pfad, falls niemand mehr in die Verwaltung kommt (z.B. letzter Admin hat

@@ -49,7 +49,7 @@ curl -s http://127.0.0.1:3000/api/health   # {"status":"ok"}
 ```
 
 Es wird kein lokaler Build gebraucht: Compose zieht das per CI gebaute Image
-`ghcr.io/leviora-studio/limen`. Ohne Angabe läuft `:latest` — für den Produktivbetrieb besser
+`ghcr.io/orveliaio/limen`. Ohne Angabe läuft `:latest` — für den Produktivbetrieb besser
 auf eine Version pinnen, z.B. `LIMEN_TAG=1.0.5` in der `.env`.
 
 Beim ersten Start werden die DB-Migrationen angewandt, der erste SSO-Admin aus
@@ -159,7 +159,7 @@ Im Docker-Betrieb z.B. via `docker compose run --rm -e … app npm run rotate-en
 ## Lizenz
 
 **GNU Affero General Public License, Version 3 (AGPL-3.0-only)** — siehe [`LICENSE`](./LICENSE).
-© 2026 Leviora Studio.
+© 2026 Orvelia.
 
 Ausdrücklich **nur Version 3**, ohne die Option „oder eine spätere Version".
 
