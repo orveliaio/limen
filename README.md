@@ -50,7 +50,7 @@ curl -s http://127.0.0.1:3000/api/health   # {"status":"ok"}
 
 Es wird kein lokaler Build gebraucht: Compose zieht das per CI gebaute Image
 `ghcr.io/orveliaio/limen`. Ohne Angabe läuft `:latest` — für den Produktivbetrieb besser
-auf eine Version pinnen, z.B. `LIMEN_TAG=1.0.5` in der `.env`.
+auf eine Version pinnen, z.B. `LIMEN_TAG=1.0.8` in der `.env`.
 
 Beim ersten Start werden die DB-Migrationen angewandt, der erste SSO-Admin aus
 `ADMIN_USER`/`ADMIN_PASSWORD` angelegt und ein RS256-Signaturschlüssel erzeugt.
@@ -67,7 +67,7 @@ Beim ersten Start werden die DB-Migrationen angewandt, der erste SSO-Admin aus
 | `UPLOAD_DIR` | Avatar-Verzeichnis (Volume) |
 | `AUTH_TRUST_HOST` | `true` hinter nginx |
 | `TRUSTED_PROXY_SECRET` | Optional: Shared-Secret gegen IP-Spoofing (nginx sendet `X-Proxy-Auth`) |
-| `LIMEN_TAG` | Optional: Image-Version für Compose (z.B. `1.0.5`), sonst `latest` |
+| `LIMEN_TAG` | Optional: Image-Version für Compose (z.B. `1.0.8`), sonst `latest` |
 
 `.env.example` = schlanke Vorlage · `.env.example.read` = ausführlich kommentiertes Nachschlagewerk.
 
